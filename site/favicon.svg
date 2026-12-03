@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>onepager-md</title>
+  <rect width="64" height="64" rx="14" fill="#0d1013"/>
+  <rect x="17" y="11" width="30" height="42" rx="2" fill="#ffffff"/>
+  <rect x="17" y="11" width="30" height="9" rx="2" fill="#e4007c"/>
+  <path d="M23 29h18M23 36h18M23 43h11" stroke="#0d1013" stroke-width="3" stroke-linecap="round"/>
+  <path d="M8 18v-6h6M56 46v6h-6" fill="none" stroke="#ffd400" stroke-width="3" stroke-linecap="square"/>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/onepager-md.schema.json",
+  "name": "Associação Horta Viva",
+  "headline": "Uma horta em cada bairro, e vizinhos a cultivá-la.",
+  "subhead": "Criamos e cuidamos de hortas comunitárias em Braga, abertas a quem quer aprender, plantar e partilhar.",
+  "problem": "Há terrenos abandonados em muitos bairros, e muita gente sem lugar onde cultivar ou conhecer os vizinhos.",
+  "solution": "Transformamos esses terrenos em hortas. Cada família recebe um talhão, ferramentas emprestadas e apoio de quem já sabe. O excedente vai para a despensa solidária do bairro.",
+  "features": [
+    { "title": "Talhões para todos", "text": "Famílias, escolas e idosos cultivam lado a lado.", "icon": "leaf" },
+    { "title": "Ensinamos a plantar", "text": "Oficinas de sementeira e compostagem ao sábado de manhã.", "icon": "users" },
+    { "title": "Nada se desperdiça", "text": "O que sobra segue para a despensa solidária.", "icon": "heart" },
+    { "title": "Ferramentas partilhadas", "text": "Ninguém precisa de comprar uma enxada para começar.", "icon": "check" }
+  ],
+  "proof": [
+    { "kind": "fact", "text": "Associação sem fins lucrativos" },
+    { "kind": "fact", "text": "Aberta a voluntários de todas as idades" }
+  ],
+  "pricing": [
+    { "name": "Semente", "price": "5 € por mês", "note": "Ferramentas e sementes" },
+    { "name": "Rebento", "price": "15 € por mês", "note": "Um talhão para uma família", "featured": true },
+    { "name": "Árvore", "price": "40 € por mês", "note": "Uma oficina escolar por trimestre" }
+  ],
+  "cta": { "label": "Quero ser voluntário", "url": "https://hortaviva.example/voluntariado" },
+  "contact": { "email": "ola@hortaviva.example", "web": "hortaviva.example", "address": "Rua da Horta 12, 4700-000 Braga" },
+  "labels": { "pricing": "Apoie a horta" },
+  "theme": "nonprofit",
+  "paper": "a4",
+  "layout": "onepager",
+  "lang": "pt-PT"
+}

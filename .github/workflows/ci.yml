@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      # jsqr is a dev dependency, used only to decode QR codes in a test.
+      - run: npm ci
+      - run: npm test
+      - name: Validate and render every example with the CLI
+        run: |
+          for f in examples/*.json; do
+            node cli/onepager-md.mjs validate "$f"
+            node cli/onepager-md.mjs render "$f" --out-dir "$RUNNER_TEMP/out"
+            node cli/onepager-md.mjs preview "$f" --out "$RUNNER_TEMP/out/$(basename "${f%.json}")-previews.html"
+          done
+          ls "$RUNNER_TEMP/out"
+
+  repo-check:
+    name: Repo check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Manifests, versions, layout, skill links, site links, npm pack contents.
+      - run: npm run check
+      - name: Show what npm would publish
+        run: npm pack --dry-run

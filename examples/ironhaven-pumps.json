@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/onepager-md.schema.json",
+  "name": "Ironhaven Pumps",
+  "headline": "Industrial pumps, rebuilt to run for another decade.",
+  "subhead": "We service, rebuild and supply heavy-duty pumps for quarries, mills and treatment works.",
+  "problem": "A failed pump stops a whole line. Spare parts for older models take weeks, and a new unit costs more than the plant can spend this year.",
+  "solution": "Ironhaven strips your pump to the casing, machines new wear parts to the original drawings and tests it under load before it leaves. You get the pump back, not a quote for a new one.",
+  "features": [
+    { "title": "Rebuilt to spec", "text": "Shafts, seals and impellers are machined to the original drawings, or better.", "icon": "cube" },
+    { "title": "Load tested", "text": "Every pump runs under load on our test bench before dispatch. You get the test sheet.", "icon": "chart" },
+    { "title": "Fast turnaround", "text": "Agree a slot and we hold it. Collection and return by our own vans.", "icon": "truck" },
+    { "title": "Emergency cover", "text": "A phone line that a fitter answers, every day of the year.", "icon": "clock" },
+    { "title": "Plain written quotes", "text": "One price for parts and labour. We tell you before anything changes.", "icon": "check" },
+    { "title": "Old models welcome", "text": "If we cannot find the part, we make it.", "icon": "shield" }
+  ],
+  "proof": [
+    { "kind": "fact", "text": "Family-owned workshop" },
+    { "kind": "fact", "text": "Own test bench on site" },
+    { "kind": "fact", "text": "Collection and return included" }
+  ],
+  "cta": { "label": "Book a pump survey", "url": "https://ironhaven.example/survey" },
+  "contact": { "email": "workshop@ironhaven.example", "phone": "07700 900123", "address": "Unit 4, Forge Lane Works, Sheffield" },
+  "theme": "industrial",
+  "paper": "a4",
+  "layout": "leave-behind",
+  "lang": "en"
+}

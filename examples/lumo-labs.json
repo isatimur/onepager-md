@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/onepager-md.schema.json",
+  "name": "Lumo",
+  "headline": "Book the dog walker in ten seconds flat.",
+  "subhead": "Lumo is a booking app for dog walkers and the people whose dogs they walk.",
+  "solution": "Walkers set their hours once. Owners pick a slot, pay in the app and get a photo when the walk ends.",
+  "features": [
+    { "title": "Pick a slot", "text": "See real openings, not a phone tag.", "icon": "clock" },
+    { "title": "Pay in the app", "text": "No cash, no invoices, no chasing.", "icon": "coin" },
+    { "title": "Photo at the door", "text": "A picture lands when the walk is done.", "icon": "heart" },
+    { "title": "Same walker every time", "text": "Your dog gets to know one friendly face.", "icon": "users" }
+  ],
+  "proof": [
+    { "kind": "fact", "text": "Free for walkers" },
+    { "kind": "fact", "text": "iPhone and Android" }
+  ],
+  "cta": { "label": "Get the app", "url": "https://lumo.example/app" },
+  "qr": true,
+  "theme": "startup",
+  "layout": "social",
+  "lang": "en"
+}

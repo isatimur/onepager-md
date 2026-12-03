@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "onepager-md",
+  "displayName": "One-pager",
+  "version": "0.1.0",
+  "description": "Describe your product or company, get a one-page sales sheet you can print, send or hand out. A one-pager, a two-sided leave-behind or a social image, in five themes. Install: /plugin marketplace add isatimur/onepager-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/onepager-md/",
+  "repository": "https://github.com/isatimur/onepager-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

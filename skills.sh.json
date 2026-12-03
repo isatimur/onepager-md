@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "One-pager",
+      "description": "Describe your product or company, get a one-page sales sheet you can print, send or hand out.",
+      "skills": ["onepager-md"]
+    }
+  ]
+}

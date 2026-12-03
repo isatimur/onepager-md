@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/onepager-md.schema.json",
+  "name": "Fieldnote",
+  "logo": "assets/fieldnote-logo.svg",
+  "headline": "Site inspection notes that write themselves up.",
+  "subhead": "Fieldnote is an app for inspectors who work where the signal does not. Capture on the walk. Send the report from the car.",
+  "problem": "Inspectors take notes on paper, then lose an evening typing them into a report. Photos end up in one folder and findings in another.",
+  "solution": "Fieldnote keeps notes, photos and measurements together on the phone, works without a network, and builds the report for you when the walk is done.",
+  "features": [
+    { "title": "Works offline", "text": "Capture in basements, tunnels and plant rooms. Everything syncs when you are back online.", "icon": "cloud" },
+    { "title": "Photos pinned to findings", "text": "Take a photo and it attaches to the note you are writing. No sorting later.", "icon": "target" },
+    { "title": "One-tap report", "text": "Turn a walk into a clean PDF with your logo, your headings and a findings table.", "icon": "bolt" },
+    { "title": "Your templates", "text": "Build a checklist once. Reuse it on every site and every inspector.", "icon": "check" }
+  ],
+  "proof": [
+    { "kind": "fact", "text": "Exports to PDF and CSV" },
+    { "kind": "fact", "text": "Data stays in the EU" },
+    { "kind": "fact", "text": "Free for one inspector" }
+  ],
+  "pricing": [
+    { "name": "Solo", "price": "Free", "note": "For one inspector", "features": ["Unlimited notes", "PDF reports"] },
+    { "name": "Team", "price": "€12", "note": "per inspector, each month", "features": ["Shared templates", "Team dashboard", "Priority help"], "featured": true },
+    { "name": "Company", "price": "Talk to us", "note": "For larger fleets", "features": ["Single sign-on", "Custom export"] }
+  ],
+  "cta": { "label": "Start a free trial", "url": "https://fieldnote.example/start" },
+  "contact": { "email": "hello@fieldnote.example", "web": "fieldnote.example", "phone": "020 7946 0100" },
+  "theme": "saas",
+  "paper": "a4",
+  "layout": "onepager",
+  "lang": "en"
+}

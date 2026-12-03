@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/onepager-md.schema.json",
+  "name": "Lindqvist & Partners",
+  "headline": "Operations advice for firms that have outgrown their own habits.",
+  "subhead": "A small consultancy. We work with the leadership of mid-sized companies on how work moves through the business.",
+  "problem": "Growth adds people faster than it adds clarity. Decisions slow down, handovers drop things, and everyone is busy without the company moving faster.",
+  "solution": "We spend two weeks inside your operation, map how work really flows, and give you a short written plan with the three changes that matter most. Then we help you make them stick, or we step aside.",
+  "features": [
+    { "title": "Diagnose", "text": "Two weeks of interviews and observation with the people who do the work." },
+    { "title": "Decide", "text": "A written plan of at most three changes, each with an owner and a date." },
+    { "title": "Deliver", "text": "Optional support while your team puts the changes in place." }
+  ],
+  "proof": [
+    { "kind": "fact", "text": "Independent. We sell no software and take no referral fees." }
+  ],
+  "cta": { "label": "Book a 30-minute call", "url": "https://lindqvist.example/call" },
+  "contact": { "email": "office@lindqvist.example", "phone": "555-0142", "web": "lindqvist.example", "address": "18 Harbor Street, Suite 4" },
+  "theme": "editorial",
+  "paper": "letter",
+  "layout": "onepager",
+  "lang": "en"
+}

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One-pager · Describe your product or company, get a one-page sales sheet you can print, send or hand out.</title>
+<meta name="description" content="Describe your product or company, get a one-page sales sheet you can print, send or hand out. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/onepager-md/">
+<meta name="theme-color" content="#e3e5e8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="One-pager">
+<meta property="og:description" content="Describe your product or company, get a one-page sales sheet you can print, send or hand out.">
+<meta property="og:url" content="https://isatimur.github.io/onepager-md/">
+<meta property="og:image" content="https://isatimur.github.io/onepager-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="One-pager: three sales sheets in different themes, next to the words One-pager and the one-sentence pitch.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="onepager-md home">
+      <svg class="reg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M12 1v22M1 12h22"/></svg>
+      onepager-md
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#formats">Formats</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/onepager-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tag">Open-source agent skill · MIT</p>
+        <h1>Your product, <em>on one page.</em></h1>
+        <p class="lede">Describe your product or company, get a one-page sales sheet you can print, send or hand out.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="#themes">See the themes</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/onepager-md</code></p>
+      </div>
+      <div class="fan">
+        <a class="a" href="examples/horta-viva-nonprofit.html"><img src="shots/horta-viva.jpg" width="1191" height="1685" alt="A sales sheet in Portuguese for a community garden charity, in the nonprofit theme: green headline, sunflower circles, a donation tier row and a QR code."></a>
+        <a class="b" href="examples/lindqvist-partners-editorial.html"><img src="shots/lindqvist-partners.jpg" width="1224" height="1584" alt="A sales sheet for a consultancy in the editorial theme: a large serif headline, hairline rules and three numbered steps."></a>
+        <a class="c" href="examples/fieldnote-saas.html"><img src="shots/fieldnote.jpg" width="1191" height="1685" alt="A sales sheet for an inspection app in the SaaS theme: a bold headline, four feature cards, three pricing tiers and a QR code."></a>
+      </div>
+    </div>
+  </section>
+  <div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <section id="formats" aria-labelledby="formats-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">Three formats, one JSON file</p>
+        <h2 id="formats-title">Print it. <em>Hand it over.</em> Post it.</h2>
+        <p class="section-lede">Every picture on this page is real output from the engine. The text shrinks to fit, never below a readable size, and says what to cut when it still does not fit.</p>
+      </div>
+      <div class="formats">
+        <div class="format">
+          <div class="shots"><a href="examples/fieldnote-saas.html"><img src="shots/fieldnote.jpg" width="1191" height="1685" loading="lazy" alt="One-pager format: one A4 page with headline, problem, features, pricing and contact."></a></div>
+          <h3>One-pager <span>A4 · US LETTER</span></h3>
+          <p>One page with the story, the features, pricing and a call to action with a QR code.</p>
+        </div>
+        <div class="format">
+          <div class="shots two">
+            <a href="examples/ironhaven-pumps-industrial.html"><img src="shots/ironhaven-pumps.jpg" width="1191" height="1685" loading="lazy" alt="Leave-behind front side in the industrial theme: a charcoal header with a hazard stripe and a big capitals headline."></a>
+            <a href="examples/ironhaven-pumps-industrial.html"><img src="shots/ironhaven-pumps-back.jpg" width="1191" height="1686" loading="lazy" alt="Leave-behind back side in the industrial theme: six feature cards, contact details and a QR code."></a>
+          </div>
+          <h3>Leave-behind <span>2 SIDES</span></h3>
+          <p>Story on the front, detail and contact on the back. Print double-sided and leave it on the desk.</p>
+        </div>
+        <div class="format">
+          <div class="shots"><a href="examples/lumo-labs-startup.html"><img src="shots/lumo-labs.jpg" width="1800" height="2250" loading="lazy" alt="Social image format in the startup theme: a black and lime card for a dog-walking app, a huge headline, four feature cards and a QR code."></a></div>
+          <h3>Social image <span>1200 × 1500 PNG</span></h3>
+          <p>A picture for feeds and chat. The engine saves it as a PNG when Playwright is there.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="band" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">How it works</p>
+        <h2 id="how-title">Tell your agent. <em>It does the layout.</em></h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Describe it</h3>
+          <p>Give your coding agent the notes you have. It asks only for what is missing and writes a small JSON file.</p>
+        </li>
+        <li>
+          <h3>Pick a look</h3>
+          <p>It shows your sheet in all five themes, side by side. You choose one.</p>
+        </li>
+        <li>
+          <h3>Print or share</h3>
+          <p>You get one HTML file, ready to print, and a PDF or PNG when Playwright is installed.</p>
+        </li>
+      </ol>
+      <blockquote class="ask">“Make a one-pager for Fieldnote, our inspection app. Four features, three plans, a QR to the trial page.”</blockquote>
+    </div>
+  </section>
+
+  <section class="dark" aria-labelledby="honest-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag" style="color:#a9b0b8">Built to be trusted</p>
+        <h2 id="honest-title">It never <em>makes things up.</em></h2>
+        <p class="section-lede">A sales sheet with an invented number is worse than none. The skill uses only what you give it.</p>
+      </div>
+      <ul class="rules">
+        <li><span class="k">Proof</span><b>Your numbers only</b>Stats, quotes and facts appear only when you supply them. There are no made-up metrics or logos.</li>
+        <li><span class="k">Quotes</span><b>Every quote has a name</b>A quote without a person behind it fails validation, so the sheet never carries an anonymous testimonial.</li>
+        <li><span class="k">Fit</span><b>Readable, or told why not</b>Text shrinks to fit, never below 8 pt. If the page is still too full, the CLI names the sections to cut.</li>
+        <li><span class="k">Safe</span><b>Escaped and offline</b>All text is escaped. Right-to-left and non-Latin scripts work. The QR code is made on your machine.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">Five themes · five typefaces</p>
+        <h2 id="themes-title">The same page, <em>five voices.</em></h2>
+        <p class="section-lede">Each theme has its own type, layout and colour. Open one to see the page itself.</p>
+      </div>
+      <div class="themes">
+        <figure>
+          <a href="examples/fieldnote-saas.html"><img src="shots/theme-saas.jpg" width="1191" height="1685" loading="lazy" alt="SaaS clean theme: Geist type, a cool white page, rounded cards and one green accent."></a>
+          <figcaption><b>saas</b>Cool white, rounded cards, one green accent.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fieldnote-industrial.html"><img src="shots/theme-industrial.jpg" width="1191" height="1685" loading="lazy" alt="Industrial theme: a charcoal header with a hazard stripe, condensed capitals and square cards."></a>
+          <figcaption><b>industrial</b>Charcoal, safety yellow, condensed capitals.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fieldnote-nonprofit.html"><img src="shots/theme-nonprofit.jpg" width="1191" height="1685" loading="lazy" alt="Nonprofit warm theme: a friendly serif headline, forest green, sunflower circles and soft round shapes."></a>
+          <figcaption><b>nonprofit</b>Forest green, sunflower, soft shapes.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fieldnote-editorial.html"><img src="shots/theme-editorial.jpg" width="1191" height="1685" loading="lazy" alt="Consultancy editorial theme: a large serif headline, double rules, a drop cap and oxblood numerals."></a>
+          <figcaption><b>editorial</b>A magazine page: big serif, hairline rules.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/fieldnote-startup.html"><img src="shots/theme-startup.jpg" width="1191" height="1685" loading="lazy" alt="Startup bold theme: a black header with a huge white headline, acid lime cards with hard shadows."></a>
+          <figcaption><b>startup</b>Black and acid lime, hard shadows.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag">Examples</p>
+        <h2 id="examples-title">Five made-up companies, <em>five sheets.</em></h2>
+        <p class="section-lede">None of these businesses is real, and every number on them was written by hand. One is in Portuguese. Each opens as a live page.</p>
+      </div>
+      <table class="examples">
+        <thead><tr><th scope="col">Company</th><th scope="col">Theme</th><th scope="col">Layout</th><th scope="col">Open</th></tr></thead>
+        <tbody>
+          <tr><td>Fieldnote<span>Offline inspection notes, with pricing and a logo file.</span></td><td class="m">saas</td><td class="m">one-pager · A4</td><td class="links"><a href="examples/fieldnote-saas.html">Sheet</a> · <a href="https://github.com/isatimur/onepager-md/blob/main/examples/fieldnote.json">JSON</a></td></tr>
+          <tr><td>Ironhaven Pumps<span>A pump workshop, on both sides of the paper.</span></td><td class="m">industrial</td><td class="m">leave-behind · A4</td><td class="links"><a href="examples/ironhaven-pumps-industrial.html">Sheet</a> · <a href="https://github.com/isatimur/onepager-md/blob/main/examples/ironhaven-pumps.json">JSON</a></td></tr>
+          <tr><td>Associação Horta Viva<span>Community gardens, in Portuguese, with giving tiers.</span></td><td class="m">nonprofit</td><td class="m">one-pager · A4</td><td class="links"><a href="examples/horta-viva-nonprofit.html">Sheet</a> · <a href="https://github.com/isatimur/onepager-md/blob/main/examples/horta-viva.json">JSON</a></td></tr>
+          <tr><td>Lindqvist &amp; Partners<span>An operations consultancy, on US Letter.</span></td><td class="m">editorial</td><td class="m">one-pager · Letter</td><td class="links"><a href="examples/lindqvist-partners-editorial.html">Sheet</a> · <a href="https://github.com/isatimur/onepager-md/blob/main/examples/lindqvist-partners.json">JSON</a></td></tr>
+          <tr><td>Lumo<span>A dog-walker booking app, as a social image.</span></td><td class="m">startup</td><td class="m">social · 1200×1500</td><td class="links"><a href="examples/lumo-labs-startup.html">Sheet</a> · <a href="https://github.com/isatimur/onepager-md/blob/main/examples/lumo-labs.json">JSON</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="install" class="dark" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="head">
+        <p class="tag" style="color:#a9b0b8">Install</p>
+        <h2 id="install-title">Two lines, <em>then ask.</em></h2>
+      </div>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/onepager-md
+/plugin install onepager-md@onepager-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/onepager-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/onepager-md render sheet.json --out sheet.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF and PNG.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">onepager-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/onepager-md">Source on GitHub</a>. The QR encoder comes from <a href="https://github.com/isatimur/menu-md">menu-md</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

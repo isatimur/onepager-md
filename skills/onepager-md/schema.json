@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/onepager-md/main/schema/onepager-md.schema.json",
+  "title": "One-pager",
+  "description": "A product or company sales sheet: a headline, the problem and the answer, three to six features, optional proof and pricing, and a call to action.",
+  "type": "object",
+  "required": ["name", "headline", "solution", "features", "cta"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The product or company name." },
+    "logo": {
+      "type": "string",
+      "description": "A .png, .jpg, .svg or .webp file next to the JSON file (up to 300 KB), an https URL, or a base64 data: image. Without a logo the sheet shows a monogram."
+    },
+    "headline": { "type": "string", "minLength": 1, "maxLength": 90, "description": "The one big line." },
+    "subhead": { "type": "string", "maxLength": 200, "description": "One or two sentences under the headline." },
+    "problem": { "type": "string", "maxLength": 320, "description": "The problem the reader has." },
+    "solution": { "type": "string", "minLength": 1, "maxLength": 320, "description": "What you do about it." },
+    "features": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["title", "text"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "text": { "type": "string", "minLength": 1, "maxLength": 130 },
+          "icon": {
+            "enum": ["bolt", "shield", "clock", "chart", "chat", "globe", "lock", "leaf", "users", "star", "check", "cloud", "cube", "heart", "target", "coin", "truck"],
+            "description": "A built-in icon. Without one, the feature shows its number."
+          }
+        }
+      }
+    },
+    "proof": {
+      "type": "array",
+      "maxItems": 4,
+      "description": "Only what the user gives. Never invented.",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": ["kind", "value", "label"],
+            "additionalProperties": false,
+            "properties": {
+              "kind": { "const": "stat" },
+              "value": { "type": "string", "minLength": 1, "maxLength": 12 },
+              "label": { "type": "string", "minLength": 1, "maxLength": 50 }
+            }
+          },
+          {
+            "type": "object",
+            "required": ["kind", "text", "by"],
+            "additionalProperties": false,
+            "properties": {
+              "kind": { "const": "quote" },
+              "text": { "type": "string", "minLength": 1, "maxLength": 200 },
+              "by": { "type": "string", "minLength": 1, "maxLength": 60, "description": "Who said it. A quote without a name is not allowed." },
+              "role": { "type": "string", "maxLength": 60 }
+            }
+          },
+          {
+            "type": "object",
+            "required": ["kind", "text"],
+            "additionalProperties": false,
+            "properties": {
+              "kind": { "const": "fact" },
+              "text": { "type": "string", "minLength": 1, "maxLength": 80 }
+            }
+          }
+        ]
+      }
+    },
+    "pricing": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["name", "price"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 30 },
+          "price": { "type": "string", "minLength": 1, "maxLength": 24 },
+          "note": { "type": "string", "maxLength": 60 },
+          "features": { "type": "array", "maxItems": 4, "items": { "type": "string", "minLength": 1, "maxLength": 50 } },
+          "featured": { "type": "boolean" }
+        }
+      }
+    },
+    "cta": {
+      "type": "object",
+      "required": ["label"],
+      "additionalProperties": false,
+      "properties": {
+        "label": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "url": { "type": "string", "format": "uri", "pattern": "^https?://", "description": "Where the call to action leads. It also becomes the QR code." }
+      }
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "email": { "type": "string", "maxLength": 80 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "web": { "type": "string", "maxLength": 80 },
+        "address": { "type": "string", "maxLength": 100 }
+      }
+    },
+    "qr": { "type": "boolean", "description": "Set false to leave the QR code out. It needs cta.url." },
+    "labels": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Section headings, in the sheet's language. Built in for en, pt, es, fr and de.",
+      "properties": {
+        "problem": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "solution": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "features": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "pricing": { "type": "string", "minLength": 1, "maxLength": 30 },
+        "contact": { "type": "string", "minLength": 1, "maxLength": 30 }
+      }
+    },
+    "theme": { "enum": ["saas", "industrial", "nonprofit", "editorial", "startup"], "default": "saas" },
+    "paper": { "enum": ["a4", "letter"], "default": "a4" },
+    "layout": { "enum": ["onepager", "leave-behind", "social"], "default": "onepager" },
+    "lang": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",
+      "default": "en",
+      "description": "BCP 47 language tag. Arabic, Hebrew, Persian and Urdu set the page right to left."
+    }
+  }
+}
